@@ -17,8 +17,5 @@
   "armorstatues.screen.vanillaTweaks.toolRack.description": "将盔甲架与其上方墙面的绊线钩对齐，使盔甲架手持的工具看起来像是挂在墙上。同时会锁定盔甲架，并禁用除主手外的所有槽位。",
   "armorstatues.screen.vanillaTweaks.triggerSent": "已发送！",
   "armorstatues.screen.vanillaTweaks.unlock": "解锁",
-  "armorstatues.screen.vanillaTweaks.unlock.description": "解锁盔甲架会还原此前锁定操作所做的调整。",
-
-  "puzzlesapi.screen.type.alignments": "对齐",
-  "puzzlesapi.screen.type.vanillaTweaks": "原版调整"
+  "armorstatues.screen.vanillaTweaks.unlock.description": "解锁盔甲架会还原此前锁定操作所做的调整。"
 }
