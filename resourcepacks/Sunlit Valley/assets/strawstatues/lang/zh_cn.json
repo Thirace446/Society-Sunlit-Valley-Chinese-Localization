@@ -1,0 +1,9 @@
+{
+  "entity.strawstatues.straw_statue": "稻草雕像",
+  "item.strawstatues.straw_statue": "稻草雕像",
+  "strawstatues.screen.modelParts.name": "设置要获取雕像皮肤所用的玩家名称。",
+  "strawstatues.screen.position.rotationX": "X 轴旋转：",
+  "strawstatues.screen.position.rotationY": "Y 轴旋转：",
+  "strawstatues.screen.position.rotationZ": "Z 轴旋转：",
+  "strawstatues.screen.position.scale": "缩放："
+}
