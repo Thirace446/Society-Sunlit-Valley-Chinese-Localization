@@ -1,7 +1,7 @@
 {
-  "block.farmingforblockheads.market": "市场",
-  "container.farmingforblockheads.market": "市场",
-  "jei.farmingforblockheads:market": "市场",
+  "block.farmingforblockheads.market": "代理市场",
+  "container.farmingforblockheads.market": "代理市场",
+  "jei.farmingforblockheads:market": "代理市场",
   "entity.farmingforblockheads.merchant": "代理商人",
   "config.farmingforblockheads.merchantNames": "代理商人名称",
   "config.farmingforblockheads.merchantNames.tooltip": "代理商人可使用的名称列表。",
